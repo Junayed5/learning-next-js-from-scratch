@@ -29,11 +29,11 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <Navbar />
-      <div className="min-h-dvh">
-        <body className="min-h-full flex flex-col">{children}</body>
-      </div>
-      <Footer />
+      <body className="min-h-full flex flex-col">
+        <Navbar />
+        <div className="min-h-dvh">{children}</div>
+        <Footer />
+      </body>
     </html>
   );
 }
