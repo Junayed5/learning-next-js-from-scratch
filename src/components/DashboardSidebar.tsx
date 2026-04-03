@@ -39,16 +39,16 @@ export default function DashboardSidebar() {
           <Link href="/" className="block px-3 py-2 rounded hover:bg-gray-800">
             🏠 Home
           </Link>
-          <Link href="#" className="block px-3 py-2 rounded hover:bg-gray-800">
+          <Link href="/products" className="block px-3 py-2 rounded hover:bg-gray-800">
             📦 Products
           </Link>
-          <Link href="#" className="block px-3 py-2 rounded hover:bg-gray-800">
+          <Link href="/orders" className="block px-3 py-2 rounded hover:bg-gray-800">
             🧾 Orders
           </Link>
-          <Link href="#" className="block px-3 py-2 rounded hover:bg-gray-800">
+          <Link href="/users" className="block px-3 py-2 rounded hover:bg-gray-800">
             👥 Users
           </Link>
-          <Link href="#" className="block px-3 py-2 rounded hover:bg-gray-800">
+          <Link href="/settings" className="block px-3 py-2 rounded hover:bg-gray-800">
             ⚙️ Settings
           </Link>
         </nav>
