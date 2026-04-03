@@ -5,7 +5,7 @@
       "title": "Wireless Headphones",
       "price": 59.99,
       "category": "Electronics",
-      "image": "https://via.placeholder.com/300",
+      "image": "product.jpg",
       "description": "High-quality wireless headphones with noise cancellation.",
       "rating": 4.5,
       "stock": 25
@@ -15,7 +15,7 @@
       "title": "Smart Watch",
       "price": 99.99,
       "category": "Electronics",
-      "image": "https://via.placeholder.com/300",
+      "image": "product.jpg",
       "description": "Track your fitness and notifications with this smart watch.",
       "rating": 4.3,
       "stock": 40
@@ -25,7 +25,7 @@
       "title": "Men's Casual T-Shirt",
       "price": 19.99,
       "category": "Fashion",
-      "image": "https://via.placeholder.com/300",
+      "image": "product.jpg",
       "description": "Comfortable cotton t-shirt for everyday wear.",
       "rating": 4.2,
       "stock": 60
@@ -35,7 +35,7 @@
       "title": "Women's Handbag",
       "price": 49.99,
       "category": "Fashion",
-      "image": "https://via.placeholder.com/300",
+      "image": "product.jpg",
       "description": "Stylish handbag perfect for all occasions.",
       "rating": 4.6,
       "stock": 30
@@ -45,7 +45,7 @@
       "title": "Gaming Mouse",
       "price": 29.99,
       "category": "Electronics",
-      "image": "https://via.placeholder.com/300",
+      "image": "product.jpg",
       "description": "Ergonomic gaming mouse with customizable DPI.",
       "rating": 4.4,
       "stock": 50
@@ -55,7 +55,7 @@
       "title": "Office Chair",
       "price": 149.99,
       "category": "Furniture",
-      "image": "https://via.placeholder.com/300",
+      "image": "product.jpg",
       "description": "Comfortable ergonomic office chair with lumbar support.",
       "rating": 4.7,
       "stock": 15
@@ -65,7 +65,7 @@
       "title": "Bluetooth Speaker",
       "price": 39.99,
       "category": "Electronics",
-      "image": "https://via.placeholder.com/300",
+      "image": "product.jpg",
       "description": "Portable speaker with deep bass and long battery life.",
       "rating": 4.3,
       "stock": 35
@@ -75,7 +75,7 @@
       "title": "Running Shoes",
       "price": 79.99,
       "category": "Sports",
-      "image": "https://via.placeholder.com/300",
+      "image": "product.jpg",
       "description": "Lightweight running shoes designed for comfort.",
       "rating": 4.5,
       "stock": 45
